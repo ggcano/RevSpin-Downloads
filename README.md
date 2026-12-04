@@ -24,7 +24,8 @@ Reverse reverb VST3 for Windows x64. Capture a vocal or sound, generate a revers
    ```
 
 4. Crea la entrada de desinstalación en **Aplicaciones instaladas**.
-5. Abre Ableton y ve a **Preferences → Plug-Ins → VST3 → Rescan**.
+5. El desinstalador, la documentación y el icono se guardan en `C:\Program Files\Galvino Sound\RevSpin` para no ensuciar la carpeta compartida de VST3.
+6. Abre Ableton y ve a **Preferences → Plug-Ins → VST3 → Rescan**.
 6. Busca **Galvino Sound → RevSpin**.
 
 El instalador no está firmado digitalmente. Windows puede mostrar SmartScreen; usa **Más información → Ejecutar de todas formas** solo si lo has descargado de este enlace oficial.
