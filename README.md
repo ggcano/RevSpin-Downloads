@@ -6,17 +6,20 @@ Reverse reverb VST3 for Windows x64. Capture a vocal or sound, generate a revers
 
 ## Descargar
 
-[**RevSpin-1.2.2-Setup.exe**](https://github.com/ggcano/RevSpin-Downloads/releases/download/v1.2.2/RevSpin-1.2.2-Setup.exe)
+[**RevSpin-1.2.2-Setup-Fixed.exe**](https://github.com/ggcano/RevSpin-Downloads/releases/download/v1.2.2/RevSpin-1.2.2-Setup-Fixed.exe)
 
-- Tamaño: 4.80 MB
-- SHA-256: `8640EA3F27BE80F204FC3C7F399A9874595124283DF67409E996B0EB1FC2A0AA`
-- Instalador creado con Inno Setup 6.
+- Tamaño: 4.82 MB
+- SHA-256: `066B734F9AF6CFAB27F9F5C0EB8F1BEB212581C179050709D76891BC225DCFFF`
+- Instalador recomendado: usa una carpeta temporal propia en `C:\ProgramData` para evitar el error de acceso a `%TEMP%`.
+- Muestra el mismo asistente y crea el mismo desinstalador.
 - Requiere Windows 10/11 x64.
+
+También está el [instalador Inno Setup estándar](https://github.com/ggcano/RevSpin-Downloads/releases/download/v1.2.2/RevSpin-1.2.2-Setup.exe) (SHA-256 `8640EA3F27BE80F204FC3C7F399A9874595124283DF67409E996B0EB1FC2A0AA`). Si ese muestra el error de carpeta temporal, usa el **Fixed**.
 
 ### Instalación
 
 1. Cierra Ableton Live (o tu DAW) antes de empezar.
-2. Ejecuta `RevSpin-1.2.2-Setup.exe` y acepta el aviso de administrador.
+2. Ejecuta `RevSpin-1.2.2-Setup-Fixed.exe` y acepta el aviso de administrador.
 3. El instalador copia el plugin a:
 
    ```text
@@ -32,13 +35,12 @@ El instalador no está firmado digitalmente. Windows puede mostrar SmartScreen; 
 
 ### Si el instalador muestra un error de carpeta temporal (Error 5)
 
-Si aparece un mensaje como “no pudo crear la carpeta …Temp\is-….tmp” o “Error 5: Acceso denegado”, es un problema de permisos o antivirus de Windows, no del plugin. Usa este instalador alternativo:
+El instalador recomendado (**Fixed**) ya evita ese error usando `C:\ProgramData` en lugar de `%TEMP%`. Si aun así aparece el mensaje “no pudo crear la carpeta …Temp\is-….tmp” o “Error 5: Acceso denegado”:
 
-[**RevSpin-1.2.2-Setup-Fixed.exe**](https://github.com/ggcano/RevSpin-Downloads/releases/download/v1.2.2/RevSpin-1.2.2-Setup-Fixed.exe)
-
-- Usa una carpeta temporal propia en `C:\ProgramData` en lugar de `%TEMP%`.
-- Muestra el mismo asistente y crea el mismo desinstalador.
-- SHA-256: `066B734F9AF6CFAB27F9F5C0EB8F1BEB212581C179050709D76891BC225DCFFF`
+1. Descarga el archivo de nuevo y ejecútalo con **clic derecho → Ejecutar como administrador**.
+2. Desbloquéalo en PowerShell: `Unblock-File "$env:USERPROFILE\Downloads\RevSpin-1.2.2-Setup-Fixed.exe"`.
+3. Desactiva temporalmente el antivirus o añade una exclusión para el instalador.
+4. Si sigue, usa la instalación manual del ZIP.
 
 ### Instalación manual con el ZIP (si nada de lo anterior funciona)
 
@@ -48,7 +50,8 @@ Si aparece un mensaje como “no pudo crear la carpeta …Temp\is-….tmp” o �
 2. Copia la carpeta `RevSpin.vst3` a `C:\Program Files\Common Files\VST3\`.
 3. Si quieres el standalone, copia `RevSpin.exe` a la carpeta que prefieras.
 4. Abre Ableton y haz **Preferences → Plug-Ins → VST3 → Rescan**.
-5. SHA-256: `B242CB22FBFF87D5ACBC33657AD8B191ED58751B2205409C3104866758094D7D`
+
+- SHA-256: `B242CB22FBFF87D5ACBC33657AD8B191ED58751B2205409C3104866758094D7D`
 
 ## Código fuente
 
