@@ -9,7 +9,7 @@ Reverse reverb VST3 for Windows x64. Capture a vocal or sound, generate a revers
 [**RevSpin-1.2.1-Setup.exe**](https://github.com/ggcano/RevSpin-Downloads/releases/download/v1.2.1/RevSpin-1.2.1-Setup.exe)
 
 - Tamaño: 4.80 MB
-- SHA-256: `57A5DD25912D3BEF9174A9C0D21E0FE8E21B441BD86172EB9CA1A8A98A9949B4`
+- SHA-256: `6234496C8A210602283EC1EFBAF5FF8DFCB8D88B28A927B6609634577CC3D2FA`
 - Instalador creado con Inno Setup 6.
 - Requiere Windows 10/11 x64.
 
@@ -35,7 +35,7 @@ El repositorio de desarrollo es privado. El código fuente correspondiente a est
 
 [**RevSpin-1.2.1-Source.zip**](https://github.com/ggcano/RevSpin-Downloads/releases/download/v1.2.1/RevSpin-1.2.1-Source.zip)
 
-- SHA-256: `1FD54A161858A2930D59DBADC9F466360127D4AF4E0AAB1CA3C2ECCB38A4514A`
+- SHA-256: `387B7B55FA67ABD8E77ECB6B331698015445EFDFDDE754D213F091B839D4F5B3`
 - Licencia del código: GNU GPLv3.
 - El ZIP incluye el proyecto completo, la licencia GPLv3 y el aviso de la tipografía.
 
